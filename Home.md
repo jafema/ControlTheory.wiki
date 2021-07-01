@@ -21,6 +21,19 @@ https://controlautomaticoeducacion.com/arduino/control-pid-de-temperatura-con-ar
 http://apmonitor.com/pdc/index.php
 http://apmonitor.com/pdc/index.php/Main/ArduinoTemperatureControl
 
+nonlinear control arduino
+https://www.google.es/search?q=nonlinear+control+arduino&oq=nonlinear+control+arduino&aqs=chrome..69i57.8700j0j7&sourceid=chrome&ie=UTF-8
+
+
+
+http://apmonitor.com/do/index.php/Main/ArduinoLab
+
+http://apmonitor.com/do/index.php/Main/InfoSheet
+
+https://apmonitor.com/che436/index.php/Main/PhysicalLab
+
+http://apmonitor.com/pdc/index.php/Main/ArduinoTemperatureControl
+
 ref from MIT
 Designing Control Systems
 https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/unit-2-signals-and-systems/designing-control-systems/
