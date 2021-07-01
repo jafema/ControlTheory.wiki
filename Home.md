@@ -37,3 +37,7 @@ http://apmonitor.com/pdc/index.php/Main/ArduinoTemperatureControl
 ref from MIT
 Designing Control Systems
 https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/unit-2-signals-and-systems/designing-control-systems/
+
+The Seesaw part 2: Basic PID Theory and Arduino Implementation
+https://www.norwegiancreations.com/2016/08/the-seesaw-part-2-basic-pid-theory-and-arduino-implementation/
+
